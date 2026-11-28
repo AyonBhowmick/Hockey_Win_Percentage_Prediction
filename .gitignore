@@ -1,0 +1,10 @@
+# R session files
+.RData
+.Rhistory
+.Rproj.user/
+
+# Word lock files
+~$*.docx
+
+# macOS
+.DS_Store
